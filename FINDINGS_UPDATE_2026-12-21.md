@@ -37,8 +37,20 @@ Pilot not run per kill rule. See `csh_emg/`.
   abandon cold-start evolution if audit fails without funded pilot.
 - ChatGPT: no arena certified; EPA AQS ozone monitoring-panel
   selection primary pilot, USGS river-level backup. G0–G2
-  kill-checks (leakage, data density, strategy-ranking crossover)
-  **pending/running** at this update — no result claimed.
+  kill-checks now **complete — arena killed** (see below).
+
+## EPA ozone cold-start — G0/G1 PASS, G2 FAIL, arena killed
+EPA AirData daily ozone 2018–2024 (public domain), 37 state
+domains, 833 domain-season-year blocks. G0 data/licence/horizon
+PASS, G1 leakage audit PASS. G2 strategy-ranking crossover FAIL
+(3 of 7 checks): online ridge wins 93.3% of blocks (777/833,
+next trailing-7 3.1%), oracle strategy-switching headroom only
+0.23% (5.954 vs 5.968 ppb RMSE, gate ≥3%), no phase crossover —
+ridge modal everywhere, share rising 85.6% → 97.2% first to last
+year. A frozen from-scratch ridge captures nearly all oracle
+value; RSI policy-evolution tax cannot be repaid from that
+headroom — same closure pattern as EMG. No RSI pilot run.
+See `ozone_coldstart/`.
 
 ## References
 `REFERENCES_VERIFIED.md`: 16/17 references verified; Ref 16 title

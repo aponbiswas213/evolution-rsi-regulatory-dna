@@ -70,6 +70,7 @@ See `FINDINGS_UPDATE_2026-12-21.md`. Stage H1 hybrid null
 (LNP kill-check fail, toehold greedy wins); EMG ranking-flip
 partial then closed at equal budget; cold-start criterion adopted
 (RSI only where no frozen champion exists beforehand); CSH EMG
-pilot closed at G0; DeepSeek ALE Stage-0-only verdict; ChatGPT
-EPA ozone pilot G0–G2 pending. References verified separately
+pilot closed at G0; DeepSeek ALE Stage-0-only verdict; EPA ozone
+G0–G2 killed at G2 (online ridge wins 93.3% of blocks, oracle
+headroom 0.23%). References verified separately
 (`REFERENCES_VERIFIED.md`), manuscript not yet amended/submitted.

@@ -1,0 +1,485 @@
+{
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "files": {
+    "2018": {
+      "sha256": "156eb9372091fa8a755432c4150f9a5ed298ff7b2ba956ac06039e15f4805212",
+      "bytes": 4858167,
+      "rows_raw": 402908
+    },
+    "2019": {
+      "sha256": "ee8650f5c91f67123768790214da49329f274bbd03a1d2a07482722f44ee7763",
+      "bytes": 4700329,
+      "rows_raw": 392961
+    },
+    "2020": {
+      "sha256": "567b18deb131fc6583b33c1cb2cbf5d0259d800efebfdc36f970382a9655a448",
+      "bytes": 4720880,
+      "rows_raw": 395536
+    },
+    "2021": {
+      "sha256": "080a9fec04cb2999e308bde2c6cea6fbc938155d520a2fef8a057ffd8aae1ecf",
+      "bytes": 4724567,
+      "rows_raw": 394384
+    },
+    "2022": {
+      "sha256": "0cb205661d626ecedffd35e51a70836e203b8f56ef540ff365d773dd1a3cfd8e",
+      "bytes": 4619186,
+      "rows_raw": 387156
+    },
+    "2023": {
+      "sha256": "511cff78de12318301399bb8614a774145cb0f95fb9c522bd405acd82e114bbd",
+      "bytes": 4665012,
+      "rows_raw": 388607
+    },
+    "2024": {
+      "sha256": "bb60bb4fd676e94be686af1c2430fcd2fdb5644fce873419ccc752b0e389c12e",
+      "bytes": 4647416,
+      "rows_raw": 386972
+    }
+  },
+  "raw_rows": 2748524,
+  "sample_durations": {
+    "8-HR RUN AVG BEGIN HOUR": 2748524
+  },
+  "pollutant_standards": {
+    "Ozone 8-hour 2015": 2748524
+  },
+  "event_types": {
+    "nan": 2665263,
+    "Included": 80372,
+    "Excluded": 2889
+  },
+  "units": {
+    "Parts per million": 2748524
+  },
+  "date_parse_failures": 0,
+  "negative_frac": 3.2779302420023054e-06,
+  "dedup_removed": 0,
+  "rows_target": 2745626,
+  "target_median_ppb": 41.0,
+  "target_p99_ppb": 72.0,
+  "monitors_total": 1455,
+  "monitors_kept": 968,
+  "domains_ge5_monitors": [
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Delaware",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Virginia",
+    "Wisconsin",
+    "Wyoming"
+  ],
+  "domains_horizon_pass": [
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Delaware",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Virginia",
+    "Wisconsin",
+    "Wyoming"
+  ],
+  "horizon": {
+    "Arizona": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 42
+    },
+    "Arkansas": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 8
+    },
+    "California": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 155
+    },
+    "Colorado": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 36
+    },
+    "Delaware": {
+      "domain_days_ge3": 2556,
+      "span_days": 2557,
+      "monitors_kept": 7
+    },
+    "Florida": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 57
+    },
+    "Georgia": {
+      "domain_days_ge3": 1722,
+      "span_days": 2438,
+      "monitors_kept": 16
+    },
+    "Illinois": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 21
+    },
+    "Indiana": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 37
+    },
+    "Iowa": {
+      "domain_days_ge3": 1960,
+      "span_days": 2496,
+      "monitors_kept": 16
+    },
+    "Kansas": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 9
+    },
+    "Kentucky": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 13
+    },
+    "Louisiana": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 22
+    },
+    "Maine": {
+      "domain_days_ge3": 2544,
+      "span_days": 2557,
+      "monitors_kept": 6
+    },
+    "Maryland": {
+      "domain_days_ge3": 2554,
+      "span_days": 2557,
+      "monitors_kept": 13
+    },
+    "Massachusetts": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 17
+    },
+    "Michigan": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 28
+    },
+    "Mississippi": {
+      "domain_days_ge3": 1733,
+      "span_days": 2438,
+      "monitors_kept": 6
+    },
+    "Missouri": {
+      "domain_days_ge3": 2556,
+      "span_days": 2557,
+      "monitors_kept": 31
+    },
+    "Montana": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 7
+    },
+    "Nevada": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 19
+    },
+    "New Hampshire": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 7
+    },
+    "New Jersey": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 17
+    },
+    "New Mexico": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 20
+    },
+    "New York": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 30
+    },
+    "North Carolina": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 20
+    },
+    "North Dakota": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 9
+    },
+    "Ohio": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 29
+    },
+    "Oklahoma": {
+      "domain_days_ge3": 2380,
+      "span_days": 2536,
+      "monitors_kept": 15
+    },
+    "Pennsylvania": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 52
+    },
+    "South Dakota": {
+      "domain_days_ge3": 2549,
+      "span_days": 2557,
+      "monitors_kept": 5
+    },
+    "Tennessee": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 13
+    },
+    "Texas": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 72
+    },
+    "Utah": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 27
+    },
+    "Virginia": {
+      "domain_days_ge3": 2552,
+      "span_days": 2557,
+      "monitors_kept": 16
+    },
+    "Wisconsin": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 6
+    },
+    "Wyoming": {
+      "domain_days_ge3": 2557,
+      "span_days": 2557,
+      "monitors_kept": 22
+    }
+  },
+  "G0": {
+    "pass": true,
+    "licence": "EPA data public domain default 17 USC 105",
+    "licence_url": "https://pasteur.epa.gov/license/sciencehub-license.html"
+  },
+  "G1": {
+    "duplicate_monitor_day_after_dedup": 0,
+    "date_parse_failures": 0,
+    "domains": [
+      "Arizona",
+      "Arkansas",
+      "California",
+      "Colorado",
+      "Delaware",
+      "Florida",
+      "Georgia",
+      "Illinois",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Maine",
+      "Maryland",
+      "Massachusetts",
+      "Michigan",
+      "Mississippi",
+      "Missouri",
+      "Montana",
+      "Nevada",
+      "New Hampshire",
+      "New Jersey",
+      "New Mexico",
+      "New York",
+      "North Carolina",
+      "North Dakota",
+      "Ohio",
+      "Oklahoma",
+      "Pennsylvania",
+      "South Dakota",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Virginia",
+      "Wisconsin",
+      "Wyoming"
+    ],
+    "blocks_per_domain": {
+      "Arizona": 23,
+      "Arkansas": 23,
+      "California": 23,
+      "Colorado": 23,
+      "Delaware": 23,
+      "Florida": 23,
+      "Georgia": 18,
+      "Illinois": 23,
+      "Indiana": 23,
+      "Iowa": 18,
+      "Kansas": 23,
+      "Kentucky": 23,
+      "Louisiana": 23,
+      "Maine": 23,
+      "Maryland": 23,
+      "Massachusetts": 23,
+      "Michigan": 23,
+      "Mississippi": 18,
+      "Missouri": 23,
+      "Montana": 23,
+      "Nevada": 23,
+      "New Hampshire": 23,
+      "New Jersey": 23,
+      "New Mexico": 23,
+      "New York": 23,
+      "North Carolina": 23,
+      "North Dakota": 23,
+      "Ohio": 23,
+      "Oklahoma": 20,
+      "Pennsylvania": 23,
+      "South Dakota": 23,
+      "Tennessee": 23,
+      "Texas": 23,
+      "Utah": 23,
+      "Virginia": 23,
+      "Wisconsin": 23,
+      "Wyoming": 23
+    },
+    "leakage_assertion": "features lag>=1/past-year/train-before-test by construction",
+    "pass": true,
+    "median_blocks_per_domain": 23.0
+  },
+  "G2": {
+    "pass": false,
+    "checks": {
+      "domains_ge12": true,
+      "median_blocks_ge8": true,
+      "two_strategies_win_ge20pct": false,
+      "oracle_headroom_ge3pct": false,
+      "mean_tau_lt0.80": true,
+      "top2_each_win_ge4_domains": true,
+      "phase_crossover": false
+    },
+    "blocks": 833,
+    "win_share": {
+      "S6_ridge": 0.9327731092436975,
+      "S2_trail7": 0.031212484993997598,
+      "S1_persistence": 0.024009603841536616,
+      "S5_climatology": 0.007202881152460984,
+      "S3_trail30": 0.004801920768307323
+    },
+    "wins": {
+      "S6_ridge": 777,
+      "S2_trail7": 26,
+      "S1_persistence": 20,
+      "S5_climatology": 6,
+      "S3_trail30": 4
+    },
+    "overall_rmse": {
+      "S1_persistence": 6.646517393264331,
+      "S2_trail7": 7.277362859472335,
+      "S3_trail30": 7.491090943006047,
+      "S4_seasonal365": 10.46085012710484,
+      "S5_climatology": 7.729124729379926,
+      "S6_ridge": 5.967508639790205
+    },
+    "best_fixed": "S6_ridge",
+    "oracle_rmse": 5.954035282736158,
+    "headroom_rel": 0.0022577859316715854,
+    "mean_pairwise_tau_sampled": 0.6636399999999999,
+    "top2_domains_won": {
+      "S6_ridge": 37,
+      "S2_trail7": 19
+    },
+    "first_year_modal": [
+      "S6_ridge",
+      0.8558558558558559
+    ],
+    "last_year_modal": [
+      "S6_ridge",
+      0.9722222222222222
+    ],
+    "JJA_modal": [
+      "S6_ridge",
+      0.9234234234234234
+    ],
+    "DJF_modal": [
+      "S6_ridge",
+      0.9461077844311377
+    ]
+  }
+}
