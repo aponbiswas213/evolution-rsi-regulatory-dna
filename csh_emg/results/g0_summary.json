@@ -1,0 +1,51 @@
+{
+ "equal_budget_strategies": [
+  "recal2",
+  "pooled_recal2",
+  "forearm_recal2",
+  "wrist_recal2",
+  "znorm_frozen",
+  "nc_recal2"
+ ],
+ "dev_best": "pooled_recal2",
+ "oracle": 0.38235294117647056,
+ "frozen_best": 0.3678002450980392,
+ "oracle_gap_pp": 1.4552696078431349,
+ "winner_counts": {
+  "pooled_recal2": 29,
+  "nc_recal2": 1,
+  "recal2": 1,
+  "forearm_recal2": 1
+ },
+ "winner_share_max": 0.90625,
+ "tau_s2_s3_mean": 0.5070915282511276,
+ "tau_s2_s3_median": 0.6,
+ "sessions": 3,
+ "calibration_rounds_before_future_day": 10,
+ "table": {
+  "recal2": {
+   "S2": 0.2878370098039216,
+   "S3": 0.2927389705882353
+  },
+  "pooled_recal2": {
+   "S2": 0.38878676470588236,
+   "S3": 0.40808823529411764
+  },
+  "forearm_recal2": {
+   "S2": 0.20955882352941174,
+   "S3": 0.2467830882352941
+  },
+  "wrist_recal2": {
+   "S2": 0.20159313725490197,
+   "S3": 0.22166053921568626
+  },
+  "znorm_frozen": {
+   "S2": 0.29411764705882354,
+   "S3": 0.29856004901960786
+  },
+  "nc_recal2": {
+   "S2": 0.21430759803921567,
+   "S3": 0.20848651960784315
+  }
+ }
+}
