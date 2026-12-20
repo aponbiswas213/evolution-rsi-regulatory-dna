@@ -1,0 +1,24 @@
+{
+ "pilot_gates": {
+  "coverage_mean": 0.99975,
+  "yield": 0.99931,
+  "init_prevalence": 0.16443,
+  "test_cre": 86,
+  "passed": true
+ },
+ "icc_cre_validation": {
+  "greedyP": 0.59,
+  "v2_frozen": 0.456,
+  "hybrid_frozen": 0.487,
+  "thompson_original": 0.59,
+  "random_pool": 0.566
+ },
+ "pilot_hit_rate": {
+  "greedyP": 0.20677,
+  "v2_frozen": 0.21457,
+  "hybrid_frozen": 0.2154,
+  "thompson_original": 0.21519,
+  "random_pool": 0.16323
+ },
+ "note": "validation only; no tuning"
+}

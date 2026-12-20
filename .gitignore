@@ -1,0 +1,15 @@
+data/
+**/data/
+*.npz
+*.npy
+*.h5
+*.zip
+*.gz
+*.csv
+*.tsv
+*.log
+__pycache__/
+*.pyc
+.env
+*secret*
+*credential*

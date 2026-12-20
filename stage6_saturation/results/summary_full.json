@@ -1,0 +1,394 @@
+{
+ "verification": {
+  "campaigns": 1104,
+  "ledger_rows": 220800,
+  "budget_exact": true,
+  "duplicates": 0,
+  "max_hit_diff": 0,
+  "gen_yield": 0.9965076489533011,
+  "best_mix": {
+   "grid": 5,
+   "mix": [
+    0,
+    0.5,
+    0.3,
+    0.1,
+    0.1
+   ],
+   "hit_rate": 0.08555555555555555
+  },
+  "gen_within10bp_of_init": 0.6358192431561995
+ },
+ "summary": {
+  "v2_genome": {
+   "hit_rate": 0.08184782608695652,
+   "sd": 0.07956559999942692,
+   "hits": 16.369565217391305,
+   "mean_value": -0.018117028985507246,
+   "best": 1.0457246376811595
+  },
+  "generation_best_fixed": {
+   "hit_rate": 0.07753623188405796,
+   "sd": 0.07625889053544946,
+   "hits": 15.507246376811594,
+   "mean_value": -0.009414676083984835,
+   "best": 1.0215217391304348
+  },
+  "rsi_thompson": {
+   "hit_rate": 0.0742391304347826,
+   "sd": 0.07275321292203675,
+   "hits": 14.847826086956522,
+   "mean_value": -0.008400312082633357,
+   "best": 0.9742753623188405
+  },
+  "generation_fixed": {
+   "hit_rate": 0.07068840579710145,
+   "sd": 0.0671641198012811,
+   "hits": 14.13768115942029,
+   "mean_value": -0.011761146402104586,
+   "best": 0.9733333333333333
+  },
+  "greedyP": {
+   "hit_rate": 0.06702898550724638,
+   "sd": 0.06614140371276284,
+   "hits": 13.405797101449275,
+   "mean_value": -0.011859782608695652,
+   "best": 0.9418115942028985
+  },
+  "greedy": {
+   "hit_rate": 0.06702898550724638,
+   "sd": 0.06614140371276284,
+   "hits": 13.405797101449275,
+   "mean_value": -0.011859782608695652,
+   "best": 0.9418115942028985
+  },
+  "random_mutation": {
+   "hit_rate": 0.04934782608695652,
+   "sd": 0.04405465288133685,
+   "hits": 9.869565217391305,
+   "mean_value": -0.05768539961979495,
+   "best": 1.0403623188405797
+  },
+  "random_pool": {
+   "hit_rate": 0.04815217391304348,
+   "sd": 0.04168475752404165,
+   "hits": 9.630434782608695,
+   "mean_value": -0.05987572463768116,
+   "best": 1.0244202898550725
+  }
+ },
+ "pairs": {
+  "rsi_vs_greedyP": {
+   "diff_pp": 0.7210144927536232,
+   "ci": [
+    0.463768115942029,
+    0.9818840579710145
+   ],
+   "win_frac": 0.4855072463768116,
+   "elements_won": 14,
+   "elements": 23
+  },
+  "rsi_vs_v2_genome": {
+   "diff_pp": -0.7608695652173914,
+   "ci": [
+    -1.1594202898550725,
+    -0.34057971014492755
+   ],
+   "win_frac": 0.2753623188405797,
+   "elements_won": 9,
+   "elements": 23
+  },
+  "rsi_vs_generation_best_fixed": {
+   "diff_pp": -0.32971014492753625,
+   "ci": [
+    -0.6268115942028986,
+    -0.028985507246376784
+   ],
+   "win_frac": 0.2971014492753623,
+   "elements_won": 7,
+   "elements": 23
+  },
+  "rsi_vs_generation_fixed": {
+   "diff_pp": 0.35507246376811585,
+   "ci": [
+    0.14855072463768107,
+    0.5797101449275363
+   ],
+   "win_frac": 0.3695652173913043,
+   "elements_won": 12,
+   "elements": 23
+  },
+  "rsi_vs_greedy": {
+   "diff_pp": 0.7210144927536232,
+   "ci": [
+    0.4673913043478261,
+    0.9855072463768116
+   ],
+   "win_frac": 0.4855072463768116,
+   "elements_won": 14,
+   "elements": 23
+  },
+  "rsi_vs_random_mutation": {
+   "diff_pp": 2.489130434782609,
+   "ci": [
+    1.8478260869565217,
+    3.119565217391304
+   ],
+   "win_frac": 0.6014492753623188,
+   "elements_won": 14,
+   "elements": 23
+  },
+  "bestfixed_vs_greedyP": {
+   "diff_pp": 1.0507246376811594,
+   "ci": [
+    0.6847826086956522,
+    1.4275362318840579
+   ],
+   "win_frac": 0.5507246376811594,
+   "elements_won": 16,
+   "elements": 23
+  },
+  "v2_vs_greedyP": {
+   "diff_pp": 1.4818840579710144,
+   "ci": [
+    1.0,
+    1.9928442028985494
+   ],
+   "win_frac": 0.5507246376811594,
+   "elements_won": 15,
+   "elements": 23
+  }
+ },
+ "per_element": {
+  "BCL11A": {
+   "generation_best_fixed": 0.25,
+   "generation_fixed": 0.08333333333333334,
+   "greedy": 0.4166666666666667,
+   "greedyP": 0.4166666666666667,
+   "random_mutation": 0.0,
+   "random_pool": 0.0,
+   "rsi_thompson": 0.0,
+   "v2_genome": 0.25
+  },
+  "F9": {
+   "generation_best_fixed": 5.5,
+   "generation_fixed": 5.666666666666667,
+   "greedy": 5.083333333333333,
+   "greedyP": 5.083333333333333,
+   "random_mutation": 4.916666666666666,
+   "random_pool": 4.916666666666666,
+   "rsi_thompson": 5.416666666666667,
+   "v2_genome": 5.583333333333332
+  },
+  "FOXE1": {
+   "generation_best_fixed": 0.75,
+   "generation_fixed": 1.1666666666666667,
+   "greedy": 1.0,
+   "greedyP": 1.0,
+   "random_mutation": 1.25,
+   "random_pool": 1.25,
+   "rsi_thompson": 0.75,
+   "v2_genome": 0.6666666666666667
+  },
+  "HBB": {
+   "generation_best_fixed": 2.8333333333333335,
+   "generation_fixed": 3.5000000000000004,
+   "greedy": 3.5833333333333335,
+   "greedyP": 3.5833333333333335,
+   "random_mutation": 1.25,
+   "random_pool": 1.25,
+   "rsi_thompson": 3.25,
+   "v2_genome": 3.416666666666667
+  },
+  "HBG1": {
+   "generation_best_fixed": 2.75,
+   "generation_fixed": 5.333333333333334,
+   "greedy": 5.083333333333333,
+   "greedyP": 5.083333333333333,
+   "random_mutation": 2.5,
+   "random_pool": 2.5,
+   "rsi_thompson": 4.833333333333334,
+   "v2_genome": 3.3333333333333335
+  },
+  "HNF4A": {
+   "generation_best_fixed": 0.75,
+   "generation_fixed": 1.0833333333333335,
+   "greedy": 0.6666666666666667,
+   "greedyP": 0.6666666666666667,
+   "random_mutation": 1.0,
+   "random_pool": 1.0,
+   "rsi_thompson": 1.0,
+   "v2_genome": 0.5833333333333334
+  },
+  "IRF4": {
+   "generation_best_fixed": 13.0,
+   "generation_fixed": 10.583333333333334,
+   "greedy": 10.083333333333332,
+   "greedyP": 10.083333333333332,
+   "random_mutation": 10.416666666666668,
+   "random_pool": 10.416666666666668,
+   "rsi_thompson": 12.25,
+   "v2_genome": 12.083333333333334
+  },
+  "IRF6": {
+   "generation_best_fixed": 6.583333333333334,
+   "generation_fixed": 4.500000000000001,
+   "greedy": 3.416666666666667,
+   "greedyP": 3.416666666666667,
+   "random_mutation": 6.5,
+   "random_pool": 7.083333333333335,
+   "rsi_thompson": 4.666666666666667,
+   "v2_genome": 7.75
+  },
+  "LDLR": {
+   "generation_best_fixed": 13.999999999999998,
+   "generation_fixed": 13.25,
+   "greedy": 10.916666666666668,
+   "greedyP": 10.916666666666668,
+   "random_mutation": 8.333333333333332,
+   "random_pool": 8.333333333333332,
+   "rsi_thompson": 13.833333333333334,
+   "v2_genome": 17.166666666666668
+  },
+  "MSMB": {
+   "generation_best_fixed": 6.5,
+   "generation_fixed": 5.000000000000001,
+   "greedy": 2.9166666666666665,
+   "greedyP": 2.9166666666666665,
+   "random_mutation": 1.6666666666666667,
+   "random_pool": 1.6666666666666667,
+   "rsi_thompson": 5.000000000000001,
+   "v2_genome": 4.749999999999999
+  },
+  "MYCrs11986220": {
+   "generation_best_fixed": 2.2500000000000004,
+   "generation_fixed": 2.083333333333333,
+   "greedy": 1.7499999999999998,
+   "greedyP": 1.7499999999999998,
+   "random_mutation": 3.0833333333333335,
+   "random_pool": 3.0833333333333335,
+   "rsi_thompson": 2.5833333333333335,
+   "v2_genome": 3.0833333333333335
+  },
+  "MYCrs6983267": {
+   "generation_best_fixed": 1.4166666666666667,
+   "generation_fixed": 1.3333333333333335,
+   "greedy": 1.5833333333333335,
+   "greedyP": 1.5833333333333335,
+   "random_mutation": 0.6666666666666667,
+   "random_pool": 0.8333333333333334,
+   "rsi_thompson": 1.25,
+   "v2_genome": 1.1666666666666667
+  },
+  "PKLR-24h": {
+   "generation_best_fixed": 19.583333333333332,
+   "generation_fixed": 16.583333333333332,
+   "greedy": 15.0,
+   "greedyP": 15.0,
+   "random_mutation": 13.583333333333334,
+   "random_pool": 12.416666666666666,
+   "rsi_thompson": 18.416666666666668,
+   "v2_genome": 21.083333333333332
+  },
+  "RET": {
+   "generation_best_fixed": 0.4166666666666667,
+   "generation_fixed": 0.16666666666666669,
+   "greedy": 0.08333333333333334,
+   "greedyP": 0.08333333333333334,
+   "random_mutation": 1.0833333333333335,
+   "random_pool": 1.0833333333333335,
+   "rsi_thompson": 0.16666666666666669,
+   "v2_genome": 1.5833333333333335
+  },
+  "SORT1": {
+   "generation_best_fixed": 22.333333333333336,
+   "generation_fixed": 20.0,
+   "greedy": 21.166666666666668,
+   "greedyP": 21.166666666666668,
+   "random_mutation": 12.083333333333334,
+   "random_pool": 10.083333333333332,
+   "rsi_thompson": 21.083333333333332,
+   "v2_genome": 21.166666666666668
+  },
+  "SORT1-flip": {
+   "generation_best_fixed": 14.416666666666666,
+   "generation_fixed": 13.333333333333334,
+   "greedy": 13.5,
+   "greedyP": 13.5,
+   "random_mutation": 7.083333333333335,
+   "random_pool": 6.666666666666667,
+   "rsi_thompson": 14.75,
+   "v2_genome": 15.75
+  },
+  "SORT1.2": {
+   "generation_best_fixed": 22.0,
+   "generation_fixed": 21.666666666666668,
+   "greedy": 20.75,
+   "greedyP": 20.75,
+   "random_mutation": 10.25,
+   "random_pool": 10.333333333333334,
+   "rsi_thompson": 22.833333333333336,
+   "v2_genome": 21.5
+  },
+  "TCF7L2": {
+   "generation_best_fixed": 1.6666666666666667,
+   "generation_fixed": 1.0833333333333335,
+   "greedy": 1.7499999999999998,
+   "greedyP": 1.7499999999999998,
+   "random_mutation": 1.916666666666667,
+   "random_pool": 2.0,
+   "rsi_thompson": 1.1666666666666667,
+   "v2_genome": 2.166666666666667
+  },
+  "TERT-GBM": {
+   "generation_best_fixed": 16.083333333333336,
+   "generation_fixed": 14.000000000000002,
+   "greedy": 12.5,
+   "greedyP": 12.5,
+   "random_mutation": 10.083333333333332,
+   "random_pool": 10.083333333333332,
+   "rsi_thompson": 14.916666666666668,
+   "v2_genome": 18.583333333333332
+  },
+  "TERT-GSc": {
+   "generation_best_fixed": 17.083333333333332,
+   "generation_fixed": 14.166666666666666,
+   "greedy": 15.083333333333334,
+   "greedyP": 15.083333333333334,
+   "random_mutation": 8.75,
+   "random_pool": 8.75,
+   "rsi_thompson": 14.666666666666666,
+   "v2_genome": 17.666666666666668
+  },
+  "TERT-HEK": {
+   "generation_best_fixed": 4.25,
+   "generation_fixed": 3.0833333333333335,
+   "greedy": 3.0833333333333335,
+   "greedyP": 3.0833333333333335,
+   "random_mutation": 3.166666666666667,
+   "random_pool": 3.166666666666667,
+   "rsi_thompson": 2.75,
+   "v2_genome": 2.416666666666667
+  },
+  "ZFAND3": {
+   "generation_best_fixed": 3.6666666666666665,
+   "generation_fixed": 4.583333333333334,
+   "greedy": 4.666666666666667,
+   "greedyP": 4.666666666666667,
+   "random_mutation": 3.416666666666667,
+   "random_pool": 3.3333333333333335,
+   "rsi_thompson": 4.916666666666666,
+   "v2_genome": 6.333333333333334
+  },
+  "ZRSh-13": {
+   "generation_best_fixed": 0.25,
+   "generation_fixed": 0.33333333333333337,
+   "greedy": 0.08333333333333334,
+   "greedyP": 0.08333333333333334,
+   "random_mutation": 0.5,
+   "random_pool": 0.5,
+   "rsi_thompson": 0.25,
+   "v2_genome": 0.16666666666666669
+  }
+ }
+}

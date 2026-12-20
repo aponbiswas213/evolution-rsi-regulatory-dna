@@ -1,0 +1,142 @@
+{
+  "seed": 20261220,
+  "smoke": true,
+  "table_rows": 798064,
+  "n_locus_clusters": 308714,
+  "unused_rows": 708058,
+  "canonical_dup_removed": {
+    "hepg2_dev": 0,
+    "hepg2_val": 0,
+    "hepg2_eval": 0,
+    "k562_campaign": 0,
+    "sknsh_campaign": 0,
+    "test": 0
+  },
+  "segment_colliders_removed": {
+    "hepg2_val": 0,
+    "hepg2_eval": 0,
+    "k562_campaign": 2,
+    "sknsh_campaign": 2,
+    "test": 0
+  },
+  "band": [
+    1.1,
+    1.2
+  ],
+  "pools": {
+    "hepg2_dev": {
+      "n": 20002,
+      "projects": {
+        "GTEX": 11423,
+        "UKBB": 8226,
+        "CRE": 353
+      },
+      "sha256_of_sequences": "e4eecdcbf0bf40d69e83f54c6ba1a6acadceffdbe46dc92754070cf3a00c63a9",
+      "label_mean": {
+        "K562": 0.5447434454312893,
+        "HepG2": 0.505385836296124,
+        "SKNSH": 0.46726591012389723
+      },
+      "band_prevalence": {
+        "K562": 0.017198280171982803,
+        "HepG2": 0.015448455154484552,
+        "SKNSH": 0.015248475152484751
+      }
+    },
+    "hepg2_val": {
+      "n": 5000,
+      "projects": {
+        "GTEX": 2640,
+        "UKBB": 2268,
+        "CRE": 92
+      },
+      "sha256_of_sequences": "b7aeba8a2e0449a08f7f9e480be195c3971a888c149cf1aa7673736164678223",
+      "label_mean": {
+        "K562": 0.4414181974120181,
+        "HepG2": 0.41735295754619617,
+        "SKNSH": 0.39660564805182813
+      },
+      "band_prevalence": {
+        "K562": 0.0154,
+        "HepG2": 0.0168,
+        "SKNSH": 0.0162
+      }
+    },
+    "hepg2_eval": {
+      "n": 20002,
+      "projects": {
+        "GTEX": 11437,
+        "CRE": 366,
+        "UKBB": 8199
+      },
+      "sha256_of_sequences": "de228d2ac4350a71a562e314ed70ae12b0bd91ff8cadc94096fd3fe717df52dd",
+      "label_mean": {
+        "K562": 0.49748612280736887,
+        "HepG2": 0.4677236207889153,
+        "SKNSH": 0.41421380317132905
+      },
+      "band_prevalence": {
+        "K562": 0.014698530146985302,
+        "HepG2": 0.015198480151984802,
+        "SKNSH": 0.015998400159984
+      }
+    },
+    "k562_campaign": {
+      "n": 19999,
+      "projects": {
+        "UKBB": 8389,
+        "GTEX": 11292,
+        "CRE": 320
+      },
+      "sha256_of_sequences": "eaa52df56a23fb8c78409ebbe8a97b0d389732a54987ecf8c780ec4224242772",
+      "label_mean": {
+        "K562": 0.5298837976094163,
+        "HepG2": 0.48355529843074896,
+        "SKNSH": 0.4281638690931185
+      },
+      "band_prevalence": {
+        "K562": 0.01570078503925196,
+        "HepG2": 0.01585079253962698,
+        "SKNSH": 0.015150757537876893
+      }
+    },
+    "sknsh_campaign": {
+      "n": 19998,
+      "projects": {
+        "GTEX": 10858,
+        "UKBB": 8795,
+        "CRE": 347
+      },
+      "sha256_of_sequences": "f473cab4545d7d0f17ef0e03cf9470632970f4c03d7b059e5f068f14c56b18ae",
+      "label_mean": {
+        "K562": 0.5475771202741552,
+        "HepG2": 0.5044081653765279,
+        "SKNSH": 0.45853305685965395
+      },
+      "band_prevalence": {
+        "K562": 0.012901290129012902,
+        "HepG2": 0.015501550155015502,
+        "SKNSH": 0.016951695169516952
+      }
+    },
+    "test": {
+      "n": 5001,
+      "projects": {
+        "UKBB": 2066,
+        "GTEX": 2845,
+        "CRE": 90
+      },
+      "sha256_of_sequences": "3daefa8bfab81dc40d813aa007b777bb83d0893538ea6e452d0ee541b72cbc31",
+      "label_mean": {
+        "K562": 0.5721727593286853,
+        "HepG2": 0.5111859651585959,
+        "SKNSH": 0.4533164971551421
+      },
+      "band_prevalence": {
+        "K562": 0.01199760047990402,
+        "HepG2": 0.014797040591881624,
+        "SKNSH": 0.013997200559888023
+      }
+    }
+  }
+}

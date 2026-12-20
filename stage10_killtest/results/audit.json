@@ -1,0 +1,86 @@
+{
+ "archive_md5": "0043848d7658ac5cf402634b9685102e",
+ "licence": "CC BY-NC 4.0",
+ "zenodo": "10.5281/zenodo.15297965",
+ "rows_total": 454092,
+ "rows_128": 341152,
+ "cre_128": 128,
+ "primary_cre": 114,
+ "pair_cre_excluded": 14,
+ "primary_rows": 273988,
+ "backgrounds": 228,
+ "cells": {
+  "HEPG2": 136994,
+  "K562": 136994
+ },
+ "alleles": {
+  "A": 137008,
+  "R": 136980
+ },
+ "coverage_min": 0.9683333333333334,
+ "coverage_mean": 0.9997514619883041,
+ "coverage_median": 1.0,
+ "missing_labels": 0,
+ "duplicates": 0,
+ "dna_median_min": 53.8,
+ "parent_meta_agree": "108/114",
+ "parent_N_max": 14,
+ "kircher_overlaps": [],
+ "top_kmer_shares": [
+  {
+   "cre": "10:121010256:A:G:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "10:75928933:T:C:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "10:81164146:C:T:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "10:95535240:C:A:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "11:3663422:A:G:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "11:61595564:C:T:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "11:75110589:A:G:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "11:76887140:G:A:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "11:9336093:C:T:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  },
+  {
+   "cre": "11:94809826:C:T:wC",
+   "kircher": "BCL11A",
+   "share": 0.0
+  }
+ ],
+ "eligible": 114,
+ "validation_n": 28,
+ "test_n": 86,
+ "delta_definition": "log2Skew = log2FC - log2FC_baseline (verified numerically in audit script output check below)",
+ "skew_identity_maxerr": 1.797173521111972e-15
+}

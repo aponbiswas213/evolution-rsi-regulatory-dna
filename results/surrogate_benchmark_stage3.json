@@ -1,0 +1,32 @@
+{
+  "old_6mer_lam10_stage2": {
+    "fit_seconds": 0.01461029052734375,
+    "heldout_complex_dev_spearman": 0.5988864465828038,
+    "complex_eval_spearman": 0.5970650509376249,
+    "defined_test_reporting_only_spearman": 0.65871932042315
+  },
+  "old_6mer_lam0.03": {
+    "fit_seconds": 0.06049966812133789,
+    "heldout_complex_dev_spearman": 0.7302461069311565,
+    "complex_eval_spearman": 0.729229420986412,
+    "defined_test_reporting_only_spearman": 0.768202629485991
+  },
+  "new_features_lam0.1": {
+    "fit_seconds": 0.20615816116333008,
+    "heldout_complex_dev_spearman": 0.7421206130938348,
+    "complex_eval_spearman": 0.7408125561326295,
+    "defined_test_reporting_only_spearman": 0.780655474214865
+  },
+  "new_ensemble_stage3": {
+    "fit_seconds": 0.6505630016326904,
+    "heldout_complex_dev_spearman": 0.741223644937429,
+    "heldout_complex_dev_unc_vs_abserr_spearman": -0.00754086429085216,
+    "heldout_complex_dev_mae": 2.4376627020934016,
+    "complex_eval_spearman": 0.7396416330160656,
+    "complex_eval_unc_vs_abserr_spearman": -0.008042690379194521,
+    "complex_eval_mae": 2.4332709185024877,
+    "defined_test_reporting_only_spearman": 0.779589585113692,
+    "defined_test_reporting_only_unc_vs_abserr_spearman": -0.037716099268435575,
+    "defined_test_reporting_only_mae": 2.298509596956442
+  }
+}

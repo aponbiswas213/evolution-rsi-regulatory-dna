@@ -1,0 +1,49 @@
+{
+  "seed": 20261220,
+  "audit": {
+    "raw_rows": 6739258,
+    "no_header": true,
+    "label_min": 0.0,
+    "label_max": 17.0,
+    "label_mean": 11.147008459472662,
+    "label_median": 11.0,
+    "label_q90": 14.0,
+    "label_q99": 16.0,
+    "fraction_at_ceiling_17": 0.002548351762167289,
+    "alphabet_sample": [
+      "A",
+      "C",
+      "G",
+      "N",
+      "T"
+    ],
+    "length_110_fraction": 0.8204440310787924,
+    "constant_prefix_17": "TGCATTTTTTTCACATC",
+    "constant_suffix_13": "GGTTACGGCTGTT",
+    "note": "110-length rows = 17bp constant prefix + 80bp variable + 13bp constant suffix; other lengths are indel/error variants kept as measured",
+    "after_exact_rc_dedup": 6739258,
+    "exact_or_rc_duplicates_removed": 0,
+    "near_dup_cross_pool_segment_collisions": 1092,
+    "near_dup_colliders_removed_from_val_test": 956
+  },
+  "pools": {
+    "campaign": {
+      "n": 200000,
+      "sha256_of_sequences": "c2098dae1ef65edc13bfc8cd7f193ec2782e40d734d5636ce7c53e8924bf922a",
+      "label_mean": 11.144742863411285,
+      "label_max": 17.0
+    },
+    "validation": {
+      "n": 49542,
+      "sha256_of_sequences": "0e38b747a426076263bb599ff7630878a48d4b6d6921df6c63e251fec307bc06",
+      "label_mean": 11.150612877521894,
+      "label_max": 17.0
+    },
+    "test": {
+      "n": 49502,
+      "sha256_of_sequences": "67b78ba35334d666c3229d601f697bc90c99c9b9a45a5880d5d3ad0ca3941ff7",
+      "label_mean": 11.152450056311318,
+      "label_max": 17.0
+    }
+  }
+}
